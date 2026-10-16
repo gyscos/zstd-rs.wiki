@@ -23,3 +23,22 @@ export PATH="/usr/local/opt/llvm/bin/:$PATH"
 export CC=/usr/local/opt/llvm/bin/clang
 export AR=/usr/local/opt/llvm/bin/llvm-ar
 ```
+## Nix
+
+With [Nix](https://nixos.org), point the `wasm32-unknown-unknown` build to an unwrapped clang, so it is only used for the wasm target and the stdenv's hardening flags are left out. The C headers zstd needs (`limits.h`...) come from clang's resource directory, which is in a separate output:
+
+```bash
+export CC_wasm32_unknown_unknown="$(nix build --no-link --print-out-paths nixpkgs#llvmPackages_19.clang-unwrapped)/bin/clang"
+export AR_wasm32_unknown_unknown="$(nix build --no-link --print-out-paths nixpkgs#llvmPackages_19.bintools-unwrapped)/bin/llvm-ar"
+export CFLAGS_wasm32_unknown_unknown="-I $(nix build --no-link --print-out-paths nixpkgs#llvmPackages_19.clang-unwrapped.lib)/lib/clang/19/include"
+```
+
+Or, in a derivation, use `libcxxClang` (which provides those headers), and disable the hardening flags that make the wasm module import `env`:
+
+```nix
+CC_wasm32_unknown_unknown = "${llvmPackages.libcxxClang}/bin/clang";
+AR_wasm32_unknown_unknown = "${llvmPackages.bintools-unwrapped}/bin/llvm-ar";
+hardeningDisable = [ "zerocallusedregs" "stackprotector" ];
+```
+
+(From [#339](https://github.com/gyscos/zstd-rs/issues/339), thanks @bouk and @insipx.)
