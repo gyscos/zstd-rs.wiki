@@ -1,0 +1,555 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="964" height="2056" viewBox="0 0 964 2056" font-family="sans-serif" font-size="11" fill="#0b0b0b">
+<rect width="964" height="2056" fill="#fcfcfb"/>
+<line x1="412.0" y1="130" x2="412.0" y2="2026" stroke="#ebeae6" stroke-width="1"/>
+<line x1="464.0" y1="130" x2="464.0" y2="2026" stroke="#ebeae6" stroke-width="1"/>
+<line x1="516.0" y1="130" x2="516.0" y2="2026" stroke="#ebeae6" stroke-width="1"/>
+<line x1="568.0" y1="130" x2="568.0" y2="2026" stroke="#ebeae6" stroke-width="1"/>
+<line x1="620.0" y1="130" x2="620.0" y2="2026" stroke="#52514e" stroke-width="1"/>
+<line x1="672.0" y1="130" x2="672.0" y2="2026" stroke="#ebeae6" stroke-width="1"/>
+<line x1="724.0" y1="130" x2="724.0" y2="2026" stroke="#ebeae6" stroke-width="1"/>
+<line x1="776.0" y1="130" x2="776.0" y2="2026" stroke="#ebeae6" stroke-width="1"/>
+<line x1="828.0" y1="130" x2="828.0" y2="2026" stroke="#ebeae6" stroke-width="1"/>
+<line x1="880.0" y1="130" x2="880.0" y2="2026" stroke="#ebeae6" stroke-width="1"/>
+<line x1="932.0" y1="130" x2="932.0" y2="2026" stroke="#ebeae6" stroke-width="1"/>
+<text x="12" y="23" font-weight="bold">Time compared to C library (lower is faster)</text>
+<rect x="12" y="34" width="14" height="10" rx="2" fill="#2a78d6"/>
+<text x="32" y="43">C library, Rust allocator</text>
+<rect x="12" y="56" width="14" height="10" rx="2" fill="#eb6834"/>
+<text x="32" y="65">libzstd-rs-sys</text>
+<rect x="12" y="78" width="14" height="10" fill="#e4e3df"/>
+<text x="32" y="87">C library's own spread; error bars: lowest to highest bound of both rounds' 95% intervals</text>
+<text x="412.0" y="116" text-anchor="middle">-40%</text>
+<text x="464.0" y="116" text-anchor="middle">-30%</text>
+<text x="516.0" y="116" text-anchor="middle">-20%</text>
+<text x="568.0" y="116" text-anchor="middle">-10%</text>
+<text x="620.0" y="116" text-anchor="middle">+0%</text>
+<text x="672.0" y="116" text-anchor="middle">+10%</text>
+<text x="724.0" y="116" text-anchor="middle">+20%</text>
+<text x="776.0" y="116" text-anchor="middle">+30%</text>
+<text x="828.0" y="116" text-anchor="middle">+40%</text>
+<text x="880.0" y="116" text-anchor="middle">+50%</text>
+<text x="932.0" y="116" text-anchor="middle">+60%</text>
+<text x="406" y="126" text-anchor="end" fill="#52514e">C library</text>
+<text x="12" y="147" font-weight="bold">bulk</text>
+<text x="20" y="167.0">compress/128KiB</text>
+<text x="406" y="167.0" text-anchor="end" fill="#52514e">339 µs</text>
+<rect x="616.0" y="154" width="8.3" height="18" fill="#e4e3df"/>
+<rect x="619.1" y="155" width="1.0" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: -0.2% (-0.7% to +0.4%)</title></rect>
+<path d="M616.4 158.5H621.9M616.4 155.5v6M621.9 155.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="164" width="52.8" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +10.1% (+10.0% to +10.3%)</title></rect>
+<path d="M672.1 167.5H673.4M672.1 164.5v6M673.4 164.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="191.0">compress/4KiB</text>
+<text x="406" y="191.0" text-anchor="end" fill="#52514e">15.5 µs</text>
+<rect x="615.2" y="178" width="9.8" height="18" fill="#e4e3df"/>
+<rect x="614.9" y="179" width="5.1" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: -1.0% (-1.3% to -0.7%)</title></rect>
+<path d="M613.1 182.5H616.6M613.1 179.5v6M616.6 179.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="188" width="59.5" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +11.4% (+11.3% to +11.6%)</title></rect>
+<path d="M678.6 191.5H680.5M678.6 188.5v6M680.5 188.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="215.0">compress/4MiB</text>
+<text x="406" y="215.0" text-anchor="end" fill="#52514e">10.6 ms</text>
+<rect x="619.3" y="202" width="1.4" height="18" fill="#e4e3df"/>
+<rect x="620.0" y="203" width="2.2" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: +0.4% (-0.3% to +1.2%)</title></rect>
+<path d="M618.2 206.5H626.3M618.2 203.5v6M626.3 203.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="212" width="160.7" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +30.9% (+30.5% to +31.3%)</title></rect>
+<path d="M778.8 215.5H782.5M778.8 212.5v6M782.5 212.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="239.0">compress/64B</text>
+<text x="406" y="239.0" text-anchor="end" fill="#52514e">1.12 µs</text>
+<rect x="619.7" y="226" width="1.0" height="18" fill="#e4e3df"/>
+<rect x="620.0" y="227" width="1.6" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: +0.3% (+0.2% to +0.4%)</title></rect>
+<path d="M621.2 230.5H622.1M621.2 227.5v6M622.1 227.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="618.8" y="236" width="1.2" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: -0.2% (-0.3% to -0.1%)</title></rect>
+<path d="M618.5 239.5H619.3M618.5 236.5v6M619.3 236.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="263.0">decompress/128KiB</text>
+<text x="406" y="263.0" text-anchor="end" fill="#52514e">129 µs</text>
+<rect x="619.6" y="250" width="1.0" height="18" fill="#e4e3df"/>
+<rect x="620.0" y="251" width="1.0" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: +0.1% (+0.1% to +0.2%)</title></rect>
+<path d="M620.3 254.5H621.0M620.3 251.5v6M621.0 251.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="260" width="44.0" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +8.5% (+8.3% to +8.6%)</title></rect>
+<path d="M663.4 263.5H664.8M663.4 260.5v6M664.8 260.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="287.0">decompress/4KiB</text>
+<text x="406" y="287.0" text-anchor="end" fill="#52514e">6.57 µs</text>
+<rect x="619.7" y="274" width="1.0" height="18" fill="#e4e3df"/>
+<rect x="620.0" y="275" width="9.2" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: +1.8% (+1.6% to +2.0%)</title></rect>
+<path d="M628.1 278.5H630.2M628.1 275.5v6M630.2 275.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="284" width="84.0" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +16.1% (+16.0% to +16.3%)</title></rect>
+<path d="M703.0 287.5H704.9M703.0 284.5v6M704.9 284.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="311.0">decompress/4MiB</text>
+<text x="406" y="311.0" text-anchor="end" fill="#52514e">3.99 ms</text>
+<rect x="619.8" y="298" width="1.0" height="18" fill="#e4e3df"/>
+<rect x="620.0" y="299" width="1.0" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: +0.0% (-0.0% to +0.1%)</title></rect>
+<path d="M619.8 302.5H620.5M619.8 299.5v6M620.5 299.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="308" width="46.1" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +8.9% (+8.7% to +9.0%)</title></rect>
+<path d="M665.4 311.5H666.7M665.4 308.5v6M666.7 308.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="335.0">decompress/64B</text>
+<text x="406" y="335.0" text-anchor="end" fill="#52514e">37.5 ns</text>
+<rect x="619.0" y="322" width="1.9" height="18" fill="#e4e3df"/>
+<rect x="620.0" y="323" width="8.8" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: +1.7% (+1.5% to +2.0%)</title></rect>
+<path d="M627.7 326.5H630.4M627.7 323.5v6M630.4 323.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="332" width="77.6" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +14.9% (+5.0% to +25.1%)</title></rect>
+<path d="M646.0 335.5H750.3M646.0 332.5v6M750.3 332.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="359.0">decompress_cursor/128KiB</text>
+<text x="406" y="359.0" text-anchor="end" fill="#52514e">129 µs</text>
+<rect x="619.6" y="346" width="1.3" height="18" fill="#e4e3df"/>
+<rect x="620.0" y="347" width="1.0" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: +0.2% (+0.1% to +0.3%)</title></rect>
+<path d="M620.5 350.5H621.8M620.5 347.5v6M621.8 347.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="356" width="43.9" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +8.4% (+8.2% to +8.7%)</title></rect>
+<path d="M662.4 359.5H665.1M662.4 356.5v6M665.1 356.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="383.0">decompress_cursor/4KiB</text>
+<text x="406" y="383.0" text-anchor="end" fill="#52514e">6.57 µs</text>
+<rect x="619.3" y="370" width="1.4" height="18" fill="#e4e3df"/>
+<rect x="620.0" y="371" width="9.2" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: +1.8% (+1.7% to +1.9%)</title></rect>
+<path d="M628.8 374.5H629.7M628.8 371.5v6M629.7 371.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="380" width="84.2" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +16.2% (+16.0% to +16.3%)</title></rect>
+<path d="M703.4 383.5H704.9M703.4 380.5v6M704.9 380.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="407.0">decompress_cursor/4MiB</text>
+<text x="406" y="407.0" text-anchor="end" fill="#52514e">3.99 ms</text>
+<rect x="619.6" y="394" width="1.0" height="18" fill="#e4e3df"/>
+<rect x="620.0" y="395" width="1.0" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: +0.0% (-0.1% to +0.2%)</title></rect>
+<path d="M619.6 398.5H620.9M619.6 395.5v6M620.9 395.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="404" width="46.3" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +8.9% (+8.7% to +9.1%)</title></rect>
+<path d="M665.4 407.5H667.3M665.4 404.5v6M667.3 404.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="431.0">decompress_cursor/64B</text>
+<text x="406" y="431.0" text-anchor="end" fill="#52514e">40.1 ns</text>
+<rect x="618.8" y="418" width="2.4" height="18" fill="#e4e3df"/>
+<rect x="620.0" y="419" width="8.9" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: +1.7% (+1.5% to +1.9%)</title></rect>
+<path d="M627.7 422.5H629.8M627.7 419.5v6M629.8 419.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="428" width="95.8" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +18.4% (+9.5% to +27.6%)</title></rect>
+<path d="M669.6 431.5H763.6M669.6 428.5v6M763.6 428.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="12" y="459" font-weight="bold">levels</text>
+<text x="20" y="479.0">compress/-5</text>
+<text x="406" y="479.0" text-anchor="end" fill="#52514e">11.6 ms</text>
+<rect x="619.8" y="466" width="1.1" height="18" fill="#e4e3df"/>
+<rect x="620.0" y="467" width="1.6" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: +0.3% (-0.7% to +1.3%)</title></rect>
+<path d="M616.1 470.5H626.6M616.1 467.5v6M626.6 467.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="476" width="35.9" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +6.9% (+6.8% to +7.1%)</title></rect>
+<path d="M655.2 479.5H657.1M655.2 476.5v6M657.1 476.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="503.0">compress/1</text>
+<text x="406" y="503.0" text-anchor="end" fill="#52514e">15.6 ms</text>
+<rect x="619.0" y="490" width="2.0" height="18" fill="#e4e3df"/>
+<rect x="619.9" y="491" width="1.0" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: -0.0% (-1.1% to +1.4%)</title></rect>
+<path d="M614.2 494.5H627.3M614.2 491.5v6M627.3 491.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="500" width="36.0" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +6.9% (+6.6% to +7.2%)</title></rect>
+<path d="M654.3 503.5H657.6M654.3 500.5v6M657.6 500.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="527.0">compress/19</text>
+<text x="406" y="527.0" text-anchor="end" fill="#52514e">1.83 s</text>
+<rect x="619.0" y="514" width="4.0" height="18" fill="#e4e3df"/>
+<rect x="617.4" y="515" width="2.6" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: -0.5% (-1.0% to +0.6%)</title></rect>
+<path d="M615.0 518.5H623.1M615.0 515.5v6M623.1 515.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="603.3" y="524" width="16.7" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: -3.2% (-3.5% to -2.4%)</title></rect>
+<path d="M601.8 527.5H607.6M601.8 524.5v6M607.6 524.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="551.0">compress/3</text>
+<text x="406" y="551.0" text-anchor="end" fill="#52514e">26.5 ms</text>
+<rect x="619.0" y="538" width="3.1" height="18" fill="#e4e3df"/>
+<rect x="602.0" y="539" width="18.0" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: -3.5% (-7.3% to +0.4%)</title></rect>
+<path d="M582.0 542.5H622.0M582.0 539.5v6M622.0 539.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="548" width="81.7" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +15.7% (+15.3% to +16.6%)</title></rect>
+<path d="M699.4 551.5H706.1M699.4 548.5v6M706.1 548.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="575.0">compress/9</text>
+<text x="406" y="575.0" text-anchor="end" fill="#52514e">114 ms</text>
+<rect x="619.6" y="562" width="2.6" height="18" fill="#e4e3df"/>
+<rect x="604.5" y="563" width="15.5" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: -3.0% (-4.4% to -1.6%)</title></rect>
+<path d="M597.2 566.5H611.7M597.2 563.5v6M611.7 563.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="597.7" y="572" width="22.3" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: -4.3% (-6.3% to -0.9%)</title></rect>
+<path d="M587.4 575.5H615.4M587.4 572.5v6M615.4 572.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="599.0">decompress/-5</text>
+<text x="406" y="599.0" text-anchor="end" fill="#52514e">3.72 ms</text>
+<rect x="619.0" y="586" width="1.7" height="18" fill="#e4e3df"/>
+<rect x="619.1" y="587" width="1.0" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: -0.2% (-0.3% to +0.4%)</title></rect>
+<path d="M618.3 590.5H622.2M618.3 587.5v6M622.2 587.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="596" width="50.4" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +9.7% (+9.5% to +10.4%)</title></rect>
+<path d="M669.3 599.5H674.3M669.3 596.5v6M674.3 596.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="623.0">decompress/1</text>
+<text x="406" y="623.0" text-anchor="end" fill="#52514e">4.66 ms</text>
+<rect x="619.5" y="610" width="13.1" height="18" fill="#e4e3df"/>
+<rect x="619.3" y="611" width="1.0" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: -0.1% (-0.2% to +0.7%)</title></rect>
+<path d="M618.8 614.5H623.5M618.8 611.5v6M623.5 611.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="620" width="49.3" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +9.5% (+9.3% to +9.8%)</title></rect>
+<path d="M668.3 623.5H671.1M668.3 620.5v6M671.1 620.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="647.0">decompress/19</text>
+<text x="406" y="647.0" text-anchor="end" fill="#52514e">4.86 ms</text>
+<rect x="619.1" y="634" width="2.1" height="18" fill="#e4e3df"/>
+<rect x="616.3" y="635" width="3.7" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: -0.7% (-1.6% to +0.8%)</title></rect>
+<path d="M611.7 638.5H624.1M611.7 635.5v6M624.1 635.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="644" width="40.4" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +7.8% (+7.4% to +9.3%)</title></rect>
+<path d="M658.3 647.5H668.1M658.3 644.5v6M668.1 644.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="671.0">decompress/3</text>
+<text x="406" y="671.0" text-anchor="end" fill="#52514e">5.78 ms</text>
+<rect x="618.6" y="658" width="3.1" height="18" fill="#e4e3df"/>
+<rect x="617.2" y="659" width="2.8" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: -0.5% (-1.2% to +0.1%)</title></rect>
+<path d="M614.0 662.5H620.5M614.0 659.5v6M620.5 659.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="668" width="40.8" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +7.9% (+7.6% to +8.2%)</title></rect>
+<path d="M659.5 671.5H662.6M659.5 668.5v6M662.6 668.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="695.0">decompress/9</text>
+<text x="406" y="695.0" text-anchor="end" fill="#52514e">5.05 ms</text>
+<rect x="617.0" y="682" width="7.6" height="18" fill="#e4e3df"/>
+<rect x="617.3" y="683" width="2.7" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: -0.5% (-0.9% to +0.0%)</title></rect>
+<path d="M615.2 686.5H620.2M615.2 683.5v6M620.2 683.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="692" width="40.2" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +7.7% (+7.5% to +8.1%)</title></rect>
+<path d="M659.2 695.5H662.0M659.2 692.5v6M662.0 692.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="12" y="723" font-weight="bold">records</text>
+<text x="20" y="743.0">compress_dict/coffee-comments</text>
+<text x="406" y="743.0" text-anchor="end" fill="#52514e">4.92 ms</text>
+<rect x="618.2" y="730" width="3.6" height="18" fill="#e4e3df"/>
+<rect x="614.4" y="731" width="5.6" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: -1.1% (-1.3% to -0.8%)</title></rect>
+<path d="M613.0 734.5H615.9M613.0 731.5v6M615.9 731.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="740" width="3.2" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +0.6% (+0.1% to +1.1%)</title></rect>
+<path d="M620.7 743.5H625.7M620.7 740.5v6M625.7 740.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="767.0">compress_dict/coffee-posts</text>
+<text x="406" y="767.0" text-anchor="end" fill="#52514e">14.8 ms</text>
+<rect x="618.0" y="754" width="4.0" height="18" fill="#e4e3df"/>
+<rect x="611.1" y="755" width="8.9" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: -1.7% (-3.2% to -0.2%)</title></rect>
+<path d="M603.6 758.5H618.8M603.6 755.5v6M618.8 755.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="764" width="1.0" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +0.1% (-0.1% to +0.2%)</title></rect>
+<path d="M619.5 767.5H621.2M619.5 764.5v6M621.2 764.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="791.0">compress_dict/coffee-users</text>
+<text x="406" y="791.0" text-anchor="end" fill="#52514e">4.85 ms</text>
+<rect x="619.3" y="778" width="1.2" height="18" fill="#e4e3df"/>
+<rect x="610.3" y="779" width="9.7" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: -1.9% (-3.7% to -0.0%)</title></rect>
+<path d="M600.6 782.5H619.9M600.6 779.5v6M619.9 779.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="788" width="1.6" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +0.3% (-0.3% to +0.9%)</title></rect>
+<path d="M618.7 791.5H624.6M618.7 788.5v6M624.6 788.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="815.0">compress_dict/coffee-votes</text>
+<text x="406" y="815.0" text-anchor="end" fill="#52514e">1.15 ms</text>
+<rect x="619.4" y="802" width="1.1" height="18" fill="#e4e3df"/>
+<rect x="620.0" y="803" width="1.0" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: +0.1% (-1.7% to +2.0%)</title></rect>
+<path d="M611.0 806.5H630.6M611.0 803.5v6M630.6 803.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="812" width="41.5" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +8.0% (+7.0% to +8.9%)</title></rect>
+<path d="M656.5 815.5H666.5M656.5 812.5v6M666.5 812.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="839.0">compress_plain/coffee-comments</text>
+<text x="406" y="839.0" text-anchor="end" fill="#52514e">8.8 ms</text>
+<rect x="619.3" y="826" width="1.4" height="18" fill="#e4e3df"/>
+<rect x="620.0" y="827" width="3.1" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: +0.6% (+0.1% to +1.1%)</title></rect>
+<path d="M620.6 830.5H625.5M620.6 827.5v6M625.5 827.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="836" width="75.2" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +14.5% (+14.1% to +14.8%)</title></rect>
+<path d="M693.5 839.5H697.0M693.5 836.5v6M697.0 836.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="863.0">compress_plain/coffee-posts</text>
+<text x="406" y="863.0" text-anchor="end" fill="#52514e">18.4 ms</text>
+<rect x="619.0" y="850" width="2.0" height="18" fill="#e4e3df"/>
+<rect x="619.2" y="851" width="1.0" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: -0.2% (-0.3% to +0.0%)</title></rect>
+<path d="M618.4 854.5H620.3M618.4 851.5v6M620.3 851.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="860" width="84.2" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +16.2% (+16.0% to +16.4%)</title></rect>
+<path d="M703.0 863.5H705.1M703.0 860.5v6M705.1 860.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="887.0">compress_plain/coffee-users</text>
+<text x="406" y="887.0" text-anchor="end" fill="#52514e">9.55 ms</text>
+<rect x="619.4" y="874" width="1.1" height="18" fill="#e4e3df"/>
+<rect x="620.0" y="875" width="1.6" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: +0.3% (+0.3% to +0.4%)</title></rect>
+<path d="M621.3 878.5H622.0M621.3 875.5v6M622.0 875.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="884" width="71.0" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +13.7% (+13.3% to +14.0%)</title></rect>
+<path d="M689.3 887.5H692.7M689.3 884.5v6M692.7 884.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="911.0">compress_plain/coffee-votes</text>
+<text x="406" y="911.0" text-anchor="end" fill="#52514e">4.98 ms</text>
+<rect x="617.2" y="898" width="5.7" height="18" fill="#e4e3df"/>
+<rect x="620.0" y="899" width="1.4" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: +0.3% (-0.1% to +0.7%)</title></rect>
+<path d="M619.4 902.5H623.5M619.4 899.5v6M623.5 899.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="908" width="43.1" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +8.3% (+7.8% to +8.8%)</title></rect>
+<path d="M660.3 911.5H665.8M660.3 908.5v6M665.8 908.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="935.0">compress_prepared_dict/coffee-comments</text>
+<text x="406" y="935.0" text-anchor="end" fill="#52514e">4.91 ms</text>
+<rect x="619.1" y="922" width="1.2" height="18" fill="#e4e3df"/>
+<rect x="617.5" y="923" width="2.5" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: -0.5% (-0.5% to -0.4%)</title></rect>
+<path d="M617.4 926.5H617.7M617.4 923.5v6M617.7 923.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="932" width="4.5" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +0.9% (+0.6% to +1.3%)</title></rect>
+<path d="M622.9 935.5H626.8M622.9 932.5v6M626.8 932.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="959.0">compress_prepared_dict/coffee-posts</text>
+<text x="406" y="959.0" text-anchor="end" fill="#52514e">14.8 ms</text>
+<rect x="618.9" y="946" width="2.3" height="18" fill="#e4e3df"/>
+<rect x="609.9" y="947" width="10.1" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: -1.9% (-3.4% to -0.5%)</title></rect>
+<path d="M602.6 950.5H617.4M602.6 947.5v6M617.4 947.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="956" width="2.5" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +0.5% (+0.0% to +0.9%)</title></rect>
+<path d="M620.1 959.5H624.9M620.1 956.5v6M624.9 956.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="983.0">compress_prepared_dict/coffee-users</text>
+<text x="406" y="983.0" text-anchor="end" fill="#52514e">4.85 ms</text>
+<rect x="617.6" y="970" width="4.6" height="18" fill="#e4e3df"/>
+<rect x="609.2" y="971" width="10.8" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: -2.1% (-3.8% to -0.4%)</title></rect>
+<path d="M600.4 974.5H618.0M600.4 971.5v6M618.0 971.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="980" width="1.8" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +0.4% (+0.0% to +0.7%)</title></rect>
+<path d="M620.1 983.5H623.5M620.1 980.5v6M623.5 980.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="1007.0">compress_prepared_dict/coffee-votes</text>
+<text x="406" y="1007.0" text-anchor="end" fill="#52514e">1.15 ms</text>
+<rect x="619.6" y="994" width="1.0" height="18" fill="#e4e3df"/>
+<rect x="620.0" y="995" width="6.2" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: +1.2% (-1.4% to +3.8%)</title></rect>
+<path d="M612.6 998.5H639.7M612.6 995.5v6M639.7 995.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="1004" width="37.5" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +7.2% (+6.9% to +7.6%)</title></rect>
+<path d="M655.7 1007.5H659.5M655.7 1004.5v6M659.5 1004.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="1031.0">decompress_dict/coffee-comments</text>
+<text x="406" y="1031.0" text-anchor="end" fill="#52514e">1.29 ms</text>
+<rect x="619.7" y="1018" width="1.0" height="18" fill="#e4e3df"/>
+<rect x="617.7" y="1019" width="2.3" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: -0.4% (-0.5% to -0.3%)</title></rect>
+<path d="M617.2 1022.5H618.2M617.2 1019.5v6M618.2 1019.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="1028" width="61.7" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +11.9% (+11.0% to +12.7%)</title></rect>
+<path d="M677.4 1031.5H686.1M677.4 1028.5v6M686.1 1028.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="1055.0">decompress_dict/coffee-posts</text>
+<text x="406" y="1055.0" text-anchor="end" fill="#52514e">4.04 ms</text>
+<rect x="618.8" y="1042" width="2.4" height="18" fill="#e4e3df"/>
+<rect x="619.0" y="1043" width="1.0" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: -0.2% (-0.3% to -0.0%)</title></rect>
+<path d="M618.7 1046.5H619.8M618.7 1043.5v6M619.8 1043.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="1052" width="52.1" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +10.0% (+9.8% to +10.3%)</title></rect>
+<path d="M670.9 1055.5H673.4M670.9 1052.5v6M673.4 1052.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="1079.0">decompress_dict/coffee-users</text>
+<text x="406" y="1079.0" text-anchor="end" fill="#52514e">1.29 ms</text>
+<rect x="619.6" y="1066" width="1.0" height="18" fill="#e4e3df"/>
+<rect x="619.8" y="1067" width="1.0" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: -0.0% (-0.4% to +0.3%)</title></rect>
+<path d="M617.8 1070.5H621.7M617.8 1067.5v6M621.7 1067.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="1076" width="52.5" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +10.1% (+9.4% to +10.8%)</title></rect>
+<path d="M669.1 1079.5H676.1M669.1 1076.5v6M676.1 1076.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="1103.0">decompress_dict/coffee-votes</text>
+<text x="406" y="1103.0" text-anchor="end" fill="#52514e">312 µs</text>
+<rect x="617.7" y="1090" width="4.4" height="18" fill="#e4e3df"/>
+<rect x="615.6" y="1091" width="4.4" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: -0.9% (-1.5% to -0.2%)</title></rect>
+<path d="M612.4 1094.5H619.1M612.4 1091.5v6M619.1 1091.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="1100" width="73.6" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +14.2% (+11.5% to +17.0%)</title></rect>
+<path d="M679.6 1103.5H708.2M679.6 1100.5v6M708.2 1100.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="1127.0">decompress_plain/coffee-comments</text>
+<text x="406" y="1127.0" text-anchor="end" fill="#52514e">3.02 ms</text>
+<rect x="619.7" y="1114" width="1.0" height="18" fill="#e4e3df"/>
+<rect x="620.0" y="1115" width="36.0" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: +6.9% (+6.9% to +7.0%)</title></rect>
+<path d="M655.6 1118.5H656.5M655.6 1115.5v6M656.5 1115.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="1124" width="108.8" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +20.9% (+20.8% to +21.1%)</title></rect>
+<path d="M728.1 1127.5H729.6M728.1 1124.5v6M729.6 1124.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="1151.0">decompress_plain/coffee-posts</text>
+<text x="406" y="1151.0" text-anchor="end" fill="#52514e">5.56 ms</text>
+<rect x="619.5" y="1138" width="1.0" height="18" fill="#e4e3df"/>
+<rect x="620.0" y="1139" width="19.3" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: +3.7% (+3.6% to +3.9%)</title></rect>
+<path d="M638.8 1142.5H640.1M638.8 1139.5v6M640.1 1139.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="1148" width="113.2" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +21.8% (+21.6% to +22.0%)</title></rect>
+<path d="M732.2 1151.5H734.3M732.2 1148.5v6M734.3 1148.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="1175.0">decompress_plain/coffee-users</text>
+<text x="406" y="1175.0" text-anchor="end" fill="#52514e">3.32 ms</text>
+<rect x="619.3" y="1162" width="1.5" height="18" fill="#e4e3df"/>
+<rect x="620.0" y="1163" width="32.2" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: +6.2% (+6.2% to +6.3%)</title></rect>
+<path d="M652.0 1166.5H652.9M652.0 1163.5v6M652.9 1163.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="1172" width="107.7" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +20.7% (+20.4% to +21.0%)</title></rect>
+<path d="M726.0 1175.5H729.4M726.0 1172.5v6M729.4 1172.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="1199.0">decompress_plain/coffee-votes</text>
+<text x="406" y="1199.0" text-anchor="end" fill="#52514e">1.12 ms</text>
+<rect x="619.7" y="1186" width="1.0" height="18" fill="#e4e3df"/>
+<rect x="620.0" y="1187" width="41.8" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: +8.0% (+7.8% to +8.4%)</title></rect>
+<path d="M660.4 1190.5H663.9M660.4 1187.5v6M663.9 1187.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="1196" width="148.3" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +28.5% (+27.7% to +29.3%)</title></rect>
+<path d="M764.2 1199.5H772.5M764.2 1196.5v6M772.5 1196.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="1223.0">decompress_prepared_dict/coffee-comments</text>
+<text x="406" y="1223.0" text-anchor="end" fill="#52514e">1.29 ms</text>
+<rect x="619.0" y="1210" width="2.0" height="18" fill="#e4e3df"/>
+<rect x="617.9" y="1211" width="2.1" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: -0.4% (-0.5% to -0.3%)</title></rect>
+<path d="M617.6 1214.5H618.2M617.6 1211.5v6M618.2 1211.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="1220" width="63.1" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +12.1% (+11.2% to +13.1%)</title></rect>
+<path d="M678.3 1223.5H688.4M678.3 1220.5v6M688.4 1220.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="1247.0">decompress_prepared_dict/coffee-posts</text>
+<text x="406" y="1247.0" text-anchor="end" fill="#52514e">4.04 ms</text>
+<rect x="619.3" y="1234" width="1.5" height="18" fill="#e4e3df"/>
+<rect x="619.7" y="1235" width="1.0" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: -0.1% (-0.1% to -0.0%)</title></rect>
+<path d="M619.5 1238.5H619.9M619.5 1235.5v6M619.9 1235.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="1244" width="52.1" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +10.0% (+9.9% to +10.2%)</title></rect>
+<path d="M671.4 1247.5H672.9M671.4 1244.5v6M672.9 1244.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="1271.0">decompress_prepared_dict/coffee-users</text>
+<text x="406" y="1271.0" text-anchor="end" fill="#52514e">1.29 ms</text>
+<rect x="619.9" y="1258" width="1.0" height="18" fill="#e4e3df"/>
+<rect x="619.6" y="1259" width="1.0" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: -0.1% (-0.5% to +0.4%)</title></rect>
+<path d="M617.5 1262.5H621.9M617.5 1259.5v6M621.9 1259.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="1268" width="51.4" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +9.9% (+9.3% to +10.5%)</title></rect>
+<path d="M668.2 1271.5H674.6M668.2 1268.5v6M674.6 1268.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="1295.0">decompress_prepared_dict/coffee-votes</text>
+<text x="406" y="1295.0" text-anchor="end" fill="#52514e">312 µs</text>
+<rect x="617.7" y="1282" width="4.8" height="18" fill="#e4e3df"/>
+<rect x="615.5" y="1283" width="4.5" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: -0.9% (-1.5% to -0.2%)</title></rect>
+<path d="M612.5 1286.5H618.7M612.5 1283.5v6M618.7 1283.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="1292" width="71.9" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +13.8% (+11.4% to +16.3%)</title></rect>
+<path d="M679.5 1295.5H704.6M679.5 1292.5v6M704.6 1292.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="12" y="1323" font-weight="bold">safe_stream</text>
+<text x="20" y="1343.0">compress_stream2_64B_chunks</text>
+<text x="406" y="1343.0" text-anchor="end" fill="#52514e">391 µs</text>
+<rect x="619.0" y="1330" width="1.8" height="18" fill="#e4e3df"/>
+<rect x="615.0" y="1331" width="5.0" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: -1.0% (-1.2% to -0.8%)</title></rect>
+<path d="M614.0 1334.5H615.9M614.0 1331.5v6M615.9 1331.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="1340" width="46.7" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +9.0% (+6.6% to +11.5%)</title></rect>
+<path d="M654.1 1343.5H680.0M654.1 1340.5v6M680.0 1340.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="1367.0">decompress_stream_64B_chunks</text>
+<text x="406" y="1367.0" text-anchor="end" fill="#52514e">139 µs</text>
+<rect x="619.9" y="1354" width="1.0" height="18" fill="#e4e3df"/>
+<rect x="620.0" y="1355" width="1.9" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: +0.4% (+0.3% to +0.5%)</title></rect>
+<path d="M621.3 1358.5H622.6M621.3 1355.5v6M622.6 1355.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="1364" width="42.4" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +8.1% (+7.9% to +8.4%)</title></rect>
+<path d="M661.1 1367.5H663.8M661.1 1364.5v6M663.8 1364.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="12" y="1395" font-weight="bold">stream</text>
+<text x="20" y="1415.0">decode_all/128KiB</text>
+<text x="406" y="1415.0" text-anchor="end" fill="#52514e">138 µs</text>
+<rect x="618.9" y="1402" width="2.4" height="18" fill="#e4e3df"/>
+<rect x="620.0" y="1403" width="1.0" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: +0.2% (+0.1% to +0.3%)</title></rect>
+<path d="M620.7 1406.5H621.3M620.7 1403.5v6M621.3 1403.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="1412" width="36.9" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +7.1% (+7.1% to +7.2%)</title></rect>
+<path d="M656.7 1415.5H657.2M656.7 1412.5v6M657.2 1412.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="1439.0">decode_all/4KiB</text>
+<text x="406" y="1439.0" text-anchor="end" fill="#52514e">7.02 µs</text>
+<rect x="619.1" y="1426" width="1.7" height="18" fill="#e4e3df"/>
+<rect x="620.0" y="1427" width="9.7" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: +1.9% (+1.8% to +2.0%)</title></rect>
+<path d="M629.2 1430.5H630.3M629.2 1427.5v6M630.3 1427.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="1436" width="66.6" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +12.8% (+12.7% to +12.9%)</title></rect>
+<path d="M685.8 1439.5H687.3M685.8 1436.5v6M687.3 1436.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="1463.0">decode_all/4MiB</text>
+<text x="406" y="1463.0" text-anchor="end" fill="#52514e">4.39 ms</text>
+<rect x="619.5" y="1450" width="1.1" height="18" fill="#e4e3df"/>
+<rect x="620.0" y="1451" width="267.7" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: +51.5% (+51.4% to +51.6%)</title></rect>
+<path d="M887.4 1454.5H888.2M887.4 1451.5v6M888.2 1451.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="1460" width="276.8" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +53.2% (+47.4% to +59.0%)</title></rect>
+<path d="M866.7 1463.5H926.6M866.7 1460.5v6M926.6 1460.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="1487.0">decode_all/64B</text>
+<text x="406" y="1487.0" text-anchor="end" fill="#52514e">400 ns</text>
+<rect x="619.7" y="1474" width="1.0" height="18" fill="#e4e3df"/>
+<rect x="620.0" y="1475" width="1.0" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: +0.2% (+0.1% to +0.3%)</title></rect>
+<path d="M620.5 1478.5H621.4M620.5 1475.5v6M621.4 1475.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="522.5" y="1484" width="97.5" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: -18.7% (-21.9% to -15.6%)</title></rect>
+<path d="M506.4 1487.5H539.0M506.4 1484.5v6M539.0 1484.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="1511.0">encode_all/128KiB</text>
+<text x="406" y="1511.0" text-anchor="end" fill="#52514e">376 µs</text>
+<rect x="616.5" y="1498" width="7.1" height="18" fill="#e4e3df"/>
+<rect x="620.0" y="1499" width="4.8" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: +0.9% (+0.2% to +1.7%)</title></rect>
+<path d="M620.9 1502.5H629.0M620.9 1499.5v6M629.0 1499.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="1508" width="54.2" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +10.4% (+10.2% to +10.6%)</title></rect>
+<path d="M673.1 1511.5H675.2M673.1 1508.5v6M675.2 1508.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="1535.0">encode_all/4KiB</text>
+<text x="406" y="1535.0" text-anchor="end" fill="#52514e">17.2 µs</text>
+<rect x="615.7" y="1522" width="8.6" height="18" fill="#e4e3df"/>
+<rect x="619.7" y="1523" width="1.0" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: -0.1% (-0.8% to +0.7%)</title></rect>
+<path d="M616.0 1526.5H623.5M616.0 1523.5v6M623.5 1523.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="1532" width="55.0" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +10.6% (+10.1% to +11.1%)</title></rect>
+<path d="M672.5 1535.5H677.5M672.5 1532.5v6M677.5 1532.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="1559.0">encode_all/4MiB</text>
+<text x="406" y="1559.0" text-anchor="end" fill="#52514e">11.6 ms</text>
+<rect x="619.6" y="1546" width="1.0" height="18" fill="#e4e3df"/>
+<rect x="619.3" y="1547" width="1.0" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: -0.1% (-1.6% to +1.3%)</title></rect>
+<path d="M611.8 1550.5H627.0M611.8 1547.5v6M627.0 1547.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="1556" width="150.3" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +28.9% (+28.5% to +29.3%)</title></rect>
+<path d="M768.4 1559.5H772.4M768.4 1556.5v6M772.4 1556.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="1583.0">encode_all/64B</text>
+<text x="406" y="1583.0" text-anchor="end" fill="#52514e">1.64 µs</text>
+<rect x="619.5" y="1570" width="1.0" height="18" fill="#e4e3df"/>
+<rect x="620.0" y="1571" width="14.5" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: +2.8% (+2.6% to +2.9%)</title></rect>
+<path d="M633.4 1574.5H635.3M633.4 1571.5v6M635.3 1571.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="602.6" y="1580" width="17.4" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: -3.4% (-3.6% to -3.1%)</title></rect>
+<path d="M601.4 1583.5H603.7M601.4 1580.5v6M603.7 1580.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="1607.0">read_decoder_256B_reads/128KiB</text>
+<text x="406" y="1607.0" text-anchor="end" fill="#52514e">142 µs</text>
+<rect x="619.0" y="1594" width="2.2" height="18" fill="#e4e3df"/>
+<rect x="620.0" y="1595" width="1.0" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: +0.1% (+0.0% to +0.2%)</title></rect>
+<path d="M620.1 1598.5H621.3M620.1 1595.5v6M621.3 1595.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="1604" width="33.8" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +6.5% (+6.4% to +6.6%)</title></rect>
+<path d="M653.4 1607.5H654.5M653.4 1604.5v6M654.5 1604.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="1631.0">read_decoder_256B_reads/4KiB</text>
+<text x="406" y="1631.0" text-anchor="end" fill="#52514e">7.39 µs</text>
+<rect x="618.6" y="1618" width="2.6" height="18" fill="#e4e3df"/>
+<rect x="620.0" y="1619" width="4.3" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: +0.8% (+0.6% to +1.1%)</title></rect>
+<path d="M623.2 1622.5H625.5M623.2 1619.5v6M625.5 1619.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="1628" width="58.4" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +11.2% (+11.1% to +11.5%)</title></rect>
+<path d="M677.6 1631.5H679.8M677.6 1628.5v6M679.8 1628.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="1655.0">read_decoder_256B_reads/4MiB</text>
+<text x="406" y="1655.0" text-anchor="end" fill="#52514e">4.44 ms</text>
+<rect x="619.0" y="1642" width="1.8" height="18" fill="#e4e3df"/>
+<rect x="620.0" y="1643" width="1.2" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: +0.2% (+0.1% to +0.3%)</title></rect>
+<path d="M620.7 1646.5H621.6M620.7 1643.5v6M621.6 1643.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="1652" width="37.0" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +7.1% (+7.0% to +7.2%)</title></rect>
+<path d="M656.5 1655.5H657.3M656.5 1652.5v6M657.3 1652.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="1679.0">read_decoder_256B_reads/64B</text>
+<text x="406" y="1679.0" text-anchor="end" fill="#52514e">349 ns</text>
+<rect x="619.5" y="1666" width="1.1" height="18" fill="#e4e3df"/>
+<rect x="620.0" y="1667" width="1.0" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: +0.1% (+0.1% to +0.2%)</title></rect>
+<path d="M620.3 1670.5H621.1M620.3 1667.5v6M621.1 1667.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="500.7" y="1676" width="119.3" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: -22.9% (-25.6% to -20.2%)</title></rect>
+<path d="M486.8 1679.5H514.7M486.8 1676.5v6M514.7 1676.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="1703.0">write_decoder_512B_writes/128KiB</text>
+<text x="406" y="1703.0" text-anchor="end" fill="#52514e">137 µs</text>
+<rect x="619.5" y="1690" width="1.3" height="18" fill="#e4e3df"/>
+<rect x="620.0" y="1691" width="1.5" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: +0.3% (+0.2% to +0.4%)</title></rect>
+<path d="M621.2 1694.5H622.3M621.2 1691.5v6M622.3 1691.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="1700" width="40.0" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +7.7% (+7.6% to +7.8%)</title></rect>
+<path d="M659.4 1703.5H660.6M659.4 1700.5v6M660.6 1700.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="1727.0">write_decoder_512B_writes/4KiB</text>
+<text x="406" y="1727.0" text-anchor="end" fill="#52514e">7.16 µs</text>
+<rect x="618.9" y="1714" width="2.4" height="18" fill="#e4e3df"/>
+<rect x="620.0" y="1715" width="6.5" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: +1.3% (+1.2% to +1.3%)</title></rect>
+<path d="M626.3 1718.5H626.9M626.3 1715.5v6M626.9 1715.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="1724" width="69.1" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +13.3% (+13.1% to +13.6%)</title></rect>
+<path d="M688.0 1727.5H690.7M688.0 1724.5v6M690.7 1724.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="1751.0">write_decoder_512B_writes/4MiB</text>
+<text x="406" y="1751.0" text-anchor="end" fill="#52514e">4.31 ms</text>
+<rect x="619.1" y="1738" width="1.9" height="18" fill="#e4e3df"/>
+<rect x="620.0" y="1739" width="1.2" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: +0.2% (+0.2% to +0.3%)</title></rect>
+<path d="M620.8 1742.5H621.4M620.8 1739.5v6M621.4 1739.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="1748" width="41.8" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +8.0% (+7.9% to +8.2%)</title></rect>
+<path d="M660.9 1751.5H662.9M660.9 1748.5v6M662.9 1748.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="1775.0">write_decoder_512B_writes/64B</text>
+<text x="406" y="1775.0" text-anchor="end" fill="#52514e">358 ns</text>
+<rect x="619.4" y="1762" width="1.4" height="18" fill="#e4e3df"/>
+<rect x="585.1" y="1763" width="34.9" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: -6.7% (-6.8% to -6.6%)</title></rect>
+<path d="M584.7 1766.5H585.5M584.7 1763.5v6M585.5 1763.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="449.8" y="1772" width="170.2" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: -32.7% (-34.3% to -30.5%)</title></rect>
+<path d="M441.8 1775.5H461.5M441.8 1772.5v6M461.5 1772.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="1799.0">write_encoder_512B_writes/128KiB</text>
+<text x="406" y="1799.0" text-anchor="end" fill="#52514e">375 µs</text>
+<rect x="618.1" y="1786" width="3.9" height="18" fill="#e4e3df"/>
+<rect x="620.0" y="1787" width="6.3" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: +1.2% (+1.2% to +1.3%)</title></rect>
+<path d="M626.1 1790.5H626.7M626.1 1787.5v6M626.7 1787.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="1796" width="52.1" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +10.0% (+9.8% to +10.2%)</title></rect>
+<path d="M671.1 1799.5H673.1M671.1 1796.5v6M673.1 1796.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="1823.0">write_encoder_512B_writes/4KiB</text>
+<text x="406" y="1823.0" text-anchor="end" fill="#52514e">28.8 µs</text>
+<rect x="617.0" y="1810" width="5.8" height="18" fill="#e4e3df"/>
+<rect x="620.0" y="1811" width="1.0" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: +0.1% (-1.0% to +1.2%)</title></rect>
+<path d="M614.7 1814.5H626.3M614.7 1811.5v6M626.3 1811.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="1820" width="28.6" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +5.5% (+4.9% to +6.1%)</title></rect>
+<path d="M645.5 1823.5H651.7M645.5 1820.5v6M651.7 1820.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="1847.0">write_encoder_512B_writes/4MiB</text>
+<text x="406" y="1847.0" text-anchor="end" fill="#52514e">11.7 ms</text>
+<rect x="617.8" y="1834" width="4.5" height="18" fill="#e4e3df"/>
+<rect x="620.0" y="1835" width="6.1" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: +1.2% (+1.0% to +1.4%)</title></rect>
+<path d="M625.0 1838.5H627.4M625.0 1835.5v6M627.4 1835.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="1844" width="144.8" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +27.8% (+27.7% to +28.0%)</title></rect>
+<path d="M764.0 1847.5H765.6M764.0 1844.5v6M765.6 1844.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="1871.0">write_encoder_512B_writes/64B</text>
+<text x="406" y="1871.0" text-anchor="end" fill="#52514e">14.2 µs</text>
+<rect x="618.9" y="1858" width="2.6" height="18" fill="#e4e3df"/>
+<rect x="620.0" y="1859" width="7.8" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: +1.5% (+0.5% to +2.6%)</title></rect>
+<path d="M622.6 1862.5H633.3M622.6 1859.5v6M633.3 1859.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="618.0" y="1868" width="2.0" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: -0.4% (-0.9% to +0.1%)</title></rect>
+<path d="M615.5 1871.5H620.4M615.5 1868.5v6M620.4 1868.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="12" y="1899" font-weight="bold">with_context</text>
+<text x="20" y="1919.0">decode_100x256B</text>
+<text x="406" y="1919.0" text-anchor="end" fill="#52514e">152 µs</text>
+<rect x="619.2" y="1906" width="1.6" height="18" fill="#e4e3df"/>
+<rect x="620.0" y="1907" width="33.3" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: +6.4% (+6.4% to +6.5%)</title></rect>
+<path d="M653.1 1910.5H653.8M653.1 1907.5v6M653.8 1907.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="1916" width="102.2" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +19.7% (+19.3% to +20.1%)</title></rect>
+<path d="M720.2 1919.5H724.8M720.2 1916.5v6M724.8 1916.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="1943.0">encode_100x256B</text>
+<text x="406" y="1943.0" text-anchor="end" fill="#52514e">365 µs</text>
+<rect x="618.5" y="1930" width="3.1" height="18" fill="#e4e3df"/>
+<rect x="618.6" y="1931" width="1.4" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: -0.3% (-0.7% to +0.2%)</title></rect>
+<path d="M616.3 1934.5H621.0M616.3 1931.5v6M621.0 1931.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="1940" width="39.2" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +7.5% (+7.3% to +7.8%)</title></rect>
+<path d="M658.0 1943.5H660.4M658.0 1940.5v6M660.4 1940.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="12" y="1971" font-weight="bold">zstdmt</text>
+<text x="20" y="1991.0">bulk_4_workers_16MiB</text>
+<text x="406" y="1991.0" text-anchor="end" fill="#52514e">26.9 ms</text>
+<rect x="616.4" y="1978" width="5.9" height="18" fill="#e4e3df"/>
+<rect x="620.0" y="1979" width="5.0" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: +1.0% (-0.8% to +2.0%)</title></rect>
+<path d="M615.9 1982.5H630.2M615.9 1979.5v6M630.2 1979.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="1988" width="101.9" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +19.6% (+18.6% to +20.5%)</title></rect>
+<path d="M716.5 1991.5H726.8M716.5 1988.5v6M726.8 1988.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="2015.0">write_encoder_4_workers_16MiB</text>
+<text x="406" y="2015.0" text-anchor="end" fill="#52514e">26 ms</text>
+<rect x="609.9" y="2002" width="20.4" height="18" fill="#e4e3df"/>
+<rect x="620.0" y="2003" width="5.4" height="7" rx="2" fill="#2a78d6"><title>C library, Rust allocator: +1.0% (-0.1% to +5.5%)</title></rect>
+<path d="M619.5 2006.5H648.8M619.5 2003.5v6M648.8 2003.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="620.0" y="2012" width="139.3" height="7" rx="2" fill="#eb6834"><title>libzstd-rs-sys: +26.8% (+25.3% to +28.8%)</title></rect>
+<path d="M751.5 2015.5H769.5M751.5 2012.5v6M769.5 2012.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="412.0" y="2038" text-anchor="middle">-40%</text>
+<text x="464.0" y="2038" text-anchor="middle">-30%</text>
+<text x="516.0" y="2038" text-anchor="middle">-20%</text>
+<text x="568.0" y="2038" text-anchor="middle">-10%</text>
+<text x="620.0" y="2038" text-anchor="middle">+0%</text>
+<text x="672.0" y="2038" text-anchor="middle">+10%</text>
+<text x="724.0" y="2038" text-anchor="middle">+20%</text>
+<text x="776.0" y="2038" text-anchor="middle">+30%</text>
+<text x="828.0" y="2038" text-anchor="middle">+40%</text>
+<text x="880.0" y="2038" text-anchor="middle">+50%</text>
+<text x="932.0" y="2038" text-anchor="middle">+60%</text>
+</svg>
