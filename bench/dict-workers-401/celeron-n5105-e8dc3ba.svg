@@ -1,0 +1,371 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="964" height="1242" viewBox="0 0 964 1242" font-family="sans-serif" font-size="11" fill="#0b0b0b">
+<rect width="964" height="1242" fill="#fcfcfb"/>
+<line x1="412.0" y1="108" x2="412.0" y2="1212" stroke="#ebeae6" stroke-width="1"/>
+<line x1="459.3" y1="108" x2="459.3" y2="1212" stroke="#ebeae6" stroke-width="1"/>
+<line x1="506.5" y1="108" x2="506.5" y2="1212" stroke="#ebeae6" stroke-width="1"/>
+<line x1="553.8" y1="108" x2="553.8" y2="1212" stroke="#ebeae6" stroke-width="1"/>
+<line x1="601.1" y1="108" x2="601.1" y2="1212" stroke="#ebeae6" stroke-width="1"/>
+<line x1="648.4" y1="108" x2="648.4" y2="1212" stroke="#52514e" stroke-width="1"/>
+<line x1="695.6" y1="108" x2="695.6" y2="1212" stroke="#ebeae6" stroke-width="1"/>
+<line x1="742.9" y1="108" x2="742.9" y2="1212" stroke="#ebeae6" stroke-width="1"/>
+<line x1="790.2" y1="108" x2="790.2" y2="1212" stroke="#ebeae6" stroke-width="1"/>
+<line x1="837.5" y1="108" x2="837.5" y2="1212" stroke="#ebeae6" stroke-width="1"/>
+<line x1="884.7" y1="108" x2="884.7" y2="1212" stroke="#ebeae6" stroke-width="1"/>
+<line x1="932.0" y1="108" x2="932.0" y2="1212" stroke="#ebeae6" stroke-width="1"/>
+<text x="12" y="23" font-weight="bold">Time compared to main (lower is faster)</text>
+<rect x="12" y="34" width="14" height="10" rx="2" fill="#2a78d6"/>
+<text x="32" y="43">dict-workers-401</text>
+<rect x="12" y="56" width="14" height="10" fill="#e4e3df"/>
+<text x="32" y="65">main's own spread; error bars: lowest to highest bound of both rounds' 95% intervals</text>
+<text x="412.0" y="94" text-anchor="middle">-25%</text>
+<text x="459.3" y="94" text-anchor="middle">-20%</text>
+<text x="506.5" y="94" text-anchor="middle">-15%</text>
+<text x="553.8" y="94" text-anchor="middle">-10%</text>
+<text x="601.1" y="94" text-anchor="middle">-5%</text>
+<text x="648.4" y="94" text-anchor="middle">+0%</text>
+<text x="695.6" y="94" text-anchor="middle">+5%</text>
+<text x="742.9" y="94" text-anchor="middle">+10%</text>
+<text x="790.2" y="94" text-anchor="middle">+15%</text>
+<text x="837.5" y="94" text-anchor="middle">+20%</text>
+<text x="884.7" y="94" text-anchor="middle">+25%</text>
+<text x="932.0" y="94" text-anchor="middle">+30%</text>
+<text x="406" y="104" text-anchor="end" fill="#52514e">main</text>
+<text x="12" y="125" font-weight="bold">bulk</text>
+<text x="20" y="140.5">compress/128KiB</text>
+<text x="406" y="140.5" text-anchor="end" fill="#52514e">839 µs</text>
+<rect x="643.2" y="132" width="11.0" height="9" fill="#e4e3df"/>
+<rect x="648.4" y="133" width="1.6" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: +0.2% (-0.4% to +0.7%)</title></rect>
+<path d="M644.7 136.5H655.1M644.7 133.5v6M655.1 133.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="155.5">compress/4KiB</text>
+<text x="406" y="155.5" text-anchor="end" fill="#52514e">37 µs</text>
+<rect x="641.1" y="147" width="14.1" height="9" fill="#e4e3df"/>
+<rect x="648.4" y="148" width="1.0" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: +0.0% (-0.2% to +0.4%)</title></rect>
+<path d="M646.2 151.5H652.4M646.2 148.5v6M652.4 148.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="170.5">compress/4MiB</text>
+<text x="406" y="170.5" text-anchor="end" fill="#52514e">27.3 ms</text>
+<rect x="646.4" y="162" width="4.5" height="9" fill="#e4e3df"/>
+<rect x="648.4" y="163" width="7.5" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: +0.8% (-0.2% to +1.7%)</title></rect>
+<path d="M646.7 166.5H664.1M646.7 163.5v6M664.1 163.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="185.5">compress/64B</text>
+<text x="406" y="185.5" text-anchor="end" fill="#52514e">2.53 µs</text>
+<rect x="643.4" y="177" width="8.2" height="9" fill="#e4e3df"/>
+<rect x="633.5" y="178" width="14.8" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: -1.6% (-1.7% to -1.4%)</title></rect>
+<path d="M631.9 181.5H635.2M631.9 178.5v6M635.2 178.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="200.5">decompress/128KiB</text>
+<text x="406" y="200.5" text-anchor="end" fill="#52514e">342 µs</text>
+<rect x="648.1" y="192" width="1.0" height="9" fill="#e4e3df"/>
+<rect x="646.6" y="193" width="1.8" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: -0.2% (-0.2% to -0.2%)</title></rect>
+<path d="M646.2 196.5H646.9M646.2 193.5v6M646.9 193.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="215.5">decompress/4KiB</text>
+<text x="406" y="215.5" text-anchor="end" fill="#52514e">16.9 µs</text>
+<rect x="647.0" y="207" width="3.1" height="9" fill="#e4e3df"/>
+<rect x="647.4" y="208" width="1.0" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: -0.1% (-0.3% to +0.1%)</title></rect>
+<path d="M645.3 211.5H649.6M645.3 208.5v6M649.6 208.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="230.5">decompress/4MiB</text>
+<text x="406" y="230.5" text-anchor="end" fill="#52514e">10.7 ms</text>
+<rect x="644.3" y="222" width="8.2" height="9" fill="#e4e3df"/>
+<rect x="646.9" y="223" width="1.4" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: -0.2% (-0.2% to -0.1%)</title></rect>
+<path d="M646.5 226.5H647.4M646.5 223.5v6M647.4 223.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="245.5">decompress/64B</text>
+<text x="406" y="245.5" text-anchor="end" fill="#52514e">83.1 ns</text>
+<rect x="644.3" y="237" width="8.6" height="9" fill="#e4e3df"/>
+<rect x="648.4" y="238" width="10.9" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: +1.2% (+0.9% to +1.4%)</title></rect>
+<path d="M657.0 241.5H661.4M657.0 238.5v6M661.4 238.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="260.5">decompress_cursor/128KiB</text>
+<text x="406" y="260.5" text-anchor="end" fill="#52514e">342 µs</text>
+<rect x="648.2" y="252" width="1.0" height="9" fill="#e4e3df"/>
+<rect x="648.4" y="253" width="1.0" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: +0.0% (-0.0% to +0.0%)</title></rect>
+<path d="M648.3 256.5H648.7M648.3 253.5v6M648.7 253.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="275.5">decompress_cursor/4KiB</text>
+<text x="406" y="275.5" text-anchor="end" fill="#52514e">16.9 µs</text>
+<rect x="646.7" y="267" width="3.4" height="9" fill="#e4e3df"/>
+<rect x="648.4" y="268" width="2.1" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: +0.2% (+0.0% to +0.4%)</title></rect>
+<path d="M648.7 271.5H652.3M648.7 268.5v6M652.3 268.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="290.5">decompress_cursor/4MiB</text>
+<text x="406" y="290.5" text-anchor="end" fill="#52514e">10.7 ms</text>
+<rect x="646.4" y="282" width="4.4" height="9" fill="#e4e3df"/>
+<rect x="646.0" y="283" width="2.4" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: -0.3% (-0.4% to -0.1%)</title></rect>
+<path d="M644.3 286.5H647.8M644.3 283.5v6M647.8 283.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="305.5">decompress_cursor/64B</text>
+<text x="406" y="305.5" text-anchor="end" fill="#52514e">92.8 ns</text>
+<rect x="640.2" y="297" width="14.8" height="9" fill="#e4e3df"/>
+<rect x="648.4" y="298" width="2.4" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: +0.2% (+0.1% to +0.3%)</title></rect>
+<path d="M649.5 301.5H651.4M649.5 298.5v6M651.4 298.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="12" y="329" font-weight="bold">frames</text>
+<text x="20" y="344.5">2_workers_100x256B</text>
+<text x="406" y="344.5" text-anchor="end" fill="#52514e">812 µs</text>
+<rect x="646.3" y="336" width="4.0" height="9" fill="#e4e3df"/>
+<rect x="648.4" y="337" width="116.5" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: +12.3% (+3.8% to +20.8%)</title></rect>
+<path d="M684.3 340.5H844.9M684.3 337.5v6M844.9 337.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="359.5">2_workers_alternating_prefix_100x256B</text>
+<text x="406" y="359.5" text-anchor="end" fill="#52514e">599 µs</text>
+<rect x="647.3" y="351" width="2.1" height="9" fill="#e4e3df"/>
+<rect x="648.4" y="352" width="84.3" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: +8.9% (+2.9% to +15.0%)</title></rect>
+<path d="M675.9 355.5H790.0M675.9 352.5v6M790.0 352.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="374.5">2_workers_prefix_100x256B</text>
+<text x="406" y="374.5" text-anchor="end" fill="#52514e">351 µs</text>
+<rect x="640.8" y="366" width="15.0" height="9" fill="#e4e3df"/>
+<rect x="648.4" y="367" width="1.0" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: +0.0% (-0.1% to +0.1%)</title></rect>
+<path d="M647.3 370.5H649.7M647.3 367.5v6M649.7 367.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="389.5">no_workers_100x256B</text>
+<text x="406" y="389.5" text-anchor="end" fill="#52514e">811 µs</text>
+<rect x="644.2" y="381" width="8.3" height="9" fill="#e4e3df"/>
+<rect x="648.4" y="382" width="110.5" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: +11.7% (+3.2% to +20.2%)</title></rect>
+<path d="M678.6 385.5H839.3M678.6 382.5v6M839.3 382.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="12" y="413" font-weight="bold">records</text>
+<text x="20" y="428.5">compress_dict/coffee-comments</text>
+<text x="406" y="428.5" text-anchor="end" fill="#52514e">11.7 ms</text>
+<rect x="640.0" y="420" width="16.9" height="9" fill="#e4e3df"/>
+<rect x="648.4" y="421" width="7.7" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: +0.8% (+0.0% to +2.1%)</title></rect>
+<path d="M648.7 424.5H667.9M648.7 421.5v6M667.9 421.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="443.5">compress_dict/coffee-posts</text>
+<text x="406" y="443.5" text-anchor="end" fill="#52514e">34.5 ms</text>
+<rect x="645.0" y="435" width="6.9" height="9" fill="#e4e3df"/>
+<rect x="648.4" y="436" width="3.6" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: +0.4% (+0.0% to +0.8%)</title></rect>
+<path d="M648.4 439.5H655.9M648.4 436.5v6M655.9 436.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="458.5">compress_dict/coffee-users</text>
+<text x="406" y="458.5" text-anchor="end" fill="#52514e">11.5 ms</text>
+<rect x="644.8" y="450" width="7.3" height="9" fill="#e4e3df"/>
+<rect x="648.4" y="451" width="21.1" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: +2.2% (+2.1% to +2.4%)</title></rect>
+<path d="M668.4 454.5H670.8M668.4 451.5v6M670.8 451.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="473.5">compress_dict/coffee-votes</text>
+<text x="406" y="473.5" text-anchor="end" fill="#52514e">3.02 ms</text>
+<rect x="646.8" y="465" width="3.0" height="9" fill="#e4e3df"/>
+<rect x="648.4" y="466" width="32.7" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: +3.5% (+0.9% to +6.0%)</title></rect>
+<path d="M657.2 469.5H704.9M657.2 466.5v6M704.9 466.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="488.5">compress_plain/coffee-comments</text>
+<text x="406" y="488.5" text-anchor="end" fill="#52514e">20.3 ms</text>
+<rect x="643.9" y="480" width="8.6" height="9" fill="#e4e3df"/>
+<rect x="648.4" y="481" width="149.1" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: +15.8% (+5.5% to +25.9%)</title></rect>
+<path d="M700.8 484.5H893.0M700.8 481.5v6M893.0 481.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="503.5">compress_plain/coffee-posts</text>
+<text x="406" y="503.5" text-anchor="end" fill="#52514e">42.8 ms</text>
+<rect x="642.0" y="495" width="12.6" height="9" fill="#e4e3df"/>
+<rect x="648.4" y="496" width="148.7" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: +15.7% (+1.8% to +29.6%)</title></rect>
+<path d="M665.5 499.5H928.6M665.5 496.5v6M928.6 496.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="518.5">compress_plain/coffee-users</text>
+<text x="406" y="518.5" text-anchor="end" fill="#52514e">21.9 ms</text>
+<rect x="646.2" y="510" width="4.2" height="9" fill="#e4e3df"/>
+<rect x="648.4" y="511" width="139.3" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: +14.7% (+3.7% to +25.7%)</title></rect>
+<path d="M683.1 514.5H891.7M683.1 511.5v6M891.7 511.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="533.5">compress_plain/coffee-votes</text>
+<text x="406" y="533.5" text-anchor="end" fill="#52514e">11.9 ms</text>
+<rect x="640.1" y="525" width="19.3" height="9" fill="#e4e3df"/>
+<rect x="648.4" y="526" width="63.3" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: +6.7% (+1.6% to +11.9%)</title></rect>
+<path d="M663.6 529.5H760.4M663.6 526.5v6M760.4 526.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="548.5">compress_prepared_dict/coffee-comments</text>
+<text x="406" y="548.5" text-anchor="end" fill="#52514e">11.7 ms</text>
+<rect x="640.3" y="540" width="18.0" height="9" fill="#e4e3df"/>
+<rect x="648.4" y="541" width="6.4" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: +0.7% (-0.6% to +1.9%)</title></rect>
+<path d="M643.1 544.5H666.4M643.1 541.5v6M666.4 541.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="563.5">compress_prepared_dict/coffee-posts</text>
+<text x="406" y="563.5" text-anchor="end" fill="#52514e">34.3 ms</text>
+<rect x="642.3" y="555" width="10.6" height="9" fill="#e4e3df"/>
+<rect x="648.4" y="556" width="11.2" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: +1.2% (+0.1% to +2.3%)</title></rect>
+<path d="M649.2 559.5H669.7M649.2 556.5v6M669.7 556.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="578.5">compress_prepared_dict/coffee-users</text>
+<text x="406" y="578.5" text-anchor="end" fill="#52514e">11.5 ms</text>
+<rect x="637.8" y="570" width="14.4" height="9" fill="#e4e3df"/>
+<rect x="648.4" y="571" width="14.3" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: +1.5% (+0.5% to +2.3%)</title></rect>
+<path d="M653.4 574.5H670.4M653.4 571.5v6M670.4 571.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="593.5">compress_prepared_dict/coffee-votes</text>
+<text x="406" y="593.5" text-anchor="end" fill="#52514e">3.02 ms</text>
+<rect x="640.2" y="585" width="16.2" height="9" fill="#e4e3df"/>
+<rect x="648.4" y="586" width="18.2" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: +1.9% (+1.3% to +2.6%)</title></rect>
+<path d="M660.4 589.5H672.6M660.4 586.5v6M672.6 586.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="608.5">decompress_dict/coffee-comments</text>
+<text x="406" y="608.5" text-anchor="end" fill="#52514e">2.96 ms</text>
+<rect x="634.1" y="600" width="28.6" height="9" fill="#e4e3df"/>
+<rect x="632.6" y="601" width="15.7" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: -1.7% (-2.0% to -1.3%)</title></rect>
+<path d="M629.0 604.5H636.3M629.0 601.5v6M636.3 601.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="623.5">decompress_dict/coffee-posts</text>
+<text x="406" y="623.5" text-anchor="end" fill="#52514e">9.81 ms</text>
+<rect x="646.6" y="615" width="3.4" height="9" fill="#e4e3df"/>
+<rect x="643.3" y="616" width="5.1" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: -0.5% (-0.7% to -0.4%)</title></rect>
+<path d="M641.8 619.5H644.8M641.8 616.5v6M644.8 616.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="638.5">decompress_dict/coffee-users</text>
+<text x="406" y="638.5" text-anchor="end" fill="#52514e">2.82 ms</text>
+<rect x="644.9" y="630" width="7.0" height="9" fill="#e4e3df"/>
+<rect x="646.3" y="631" width="2.0" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: -0.2% (-0.3% to -0.1%)</title></rect>
+<path d="M645.5 634.5H647.3M645.5 631.5v6M647.3 631.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="653.5">decompress_dict/coffee-votes</text>
+<text x="406" y="653.5" text-anchor="end" fill="#52514e">650 µs</text>
+<rect x="646.0" y="645" width="4.8" height="9" fill="#e4e3df"/>
+<rect x="643.1" y="646" width="5.2" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: -0.6% (-1.2% to +0.1%)</title></rect>
+<path d="M637.0 649.5H649.5M637.0 646.5v6M649.5 646.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="668.5">decompress_plain/coffee-comments</text>
+<text x="406" y="668.5" text-anchor="end" fill="#52514e">6.8 ms</text>
+<rect x="646.1" y="660" width="4.7" height="9" fill="#e4e3df"/>
+<rect x="647.6" y="661" width="1.0" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: -0.1% (-0.2% to +0.0%)</title></rect>
+<path d="M646.6 664.5H648.6M646.6 661.5v6M648.6 661.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="683.5">decompress_plain/coffee-posts</text>
+<text x="406" y="683.5" text-anchor="end" fill="#52514e">13.6 ms</text>
+<rect x="648.0" y="675" width="1.0" height="9" fill="#e4e3df"/>
+<rect x="646.5" y="676" width="1.9" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: -0.2% (-0.4% to +0.0%)</title></rect>
+<path d="M644.5 679.5H648.6M644.5 676.5v6M648.6 676.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="698.5">decompress_plain/coffee-users</text>
+<text x="406" y="698.5" text-anchor="end" fill="#52514e">7.47 ms</text>
+<rect x="647.7" y="690" width="1.4" height="9" fill="#e4e3df"/>
+<rect x="647.8" y="691" width="1.0" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: -0.1% (-0.3% to +0.2%)</title></rect>
+<path d="M645.6 694.5H650.1M645.6 691.5v6M650.1 691.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="713.5">decompress_plain/coffee-votes</text>
+<text x="406" y="713.5" text-anchor="end" fill="#52514e">2.48 ms</text>
+<rect x="643.8" y="705" width="9.1" height="9" fill="#e4e3df"/>
+<rect x="642.8" y="706" width="5.6" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: -0.6% (-0.8% to -0.4%)</title></rect>
+<path d="M641.2 709.5H644.3M641.2 706.5v6M644.3 706.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="728.5">decompress_prepared_dict/coffee-comments</text>
+<text x="406" y="728.5" text-anchor="end" fill="#52514e">2.95 ms</text>
+<rect x="638.2" y="720" width="20.5" height="9" fill="#e4e3df"/>
+<rect x="641.1" y="721" width="7.3" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: -0.8% (-1.3% to -0.2%)</title></rect>
+<path d="M635.9 724.5H646.3M635.9 721.5v6M646.3 721.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="743.5">decompress_prepared_dict/coffee-posts</text>
+<text x="406" y="743.5" text-anchor="end" fill="#52514e">9.77 ms</text>
+<rect x="647.6" y="735" width="1.6" height="9" fill="#e4e3df"/>
+<rect x="647.6" y="736" width="1.0" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: -0.1% (-0.2% to +0.0%)</title></rect>
+<path d="M646.6 739.5H648.5M646.6 736.5v6M648.5 736.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="758.5">decompress_prepared_dict/coffee-users</text>
+<text x="406" y="758.5" text-anchor="end" fill="#52514e">2.82 ms</text>
+<rect x="645.8" y="750" width="5.0" height="9" fill="#e4e3df"/>
+<rect x="644.8" y="751" width="3.6" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: -0.4% (-0.6% to -0.2%)</title></rect>
+<path d="M643.0 754.5H646.6M643.0 751.5v6M646.6 751.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="773.5">decompress_prepared_dict/coffee-votes</text>
+<text x="406" y="773.5" text-anchor="end" fill="#52514e">649 µs</text>
+<rect x="647.4" y="765" width="1.9" height="9" fill="#e4e3df"/>
+<rect x="643.6" y="766" width="4.8" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: -0.5% (-1.1% to +0.1%)</title></rect>
+<path d="M638.3 769.5H648.9M638.3 766.5v6M648.9 766.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="12" y="797" font-weight="bold">safe_stream</text>
+<text x="20" y="812.5">compress_stream2_64B_chunks</text>
+<text x="406" y="812.5" text-anchor="end" fill="#52514e">975 µs</text>
+<rect x="647.6" y="804" width="1.7" height="9" fill="#e4e3df"/>
+<rect x="648.4" y="805" width="10.3" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: +1.1% (+0.9% to +1.2%)</title></rect>
+<path d="M657.3 808.5H660.0M657.3 805.5v6M660.0 805.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="827.5">decompress_stream_64B_chunks</text>
+<text x="406" y="827.5" text-anchor="end" fill="#52514e">371 µs</text>
+<rect x="647.5" y="819" width="1.7" height="9" fill="#e4e3df"/>
+<rect x="648.4" y="820" width="7.2" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: +0.8% (+0.6% to +0.9%)</title></rect>
+<path d="M653.9 823.5H657.1M653.9 820.5v6M657.1 820.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="12" y="851" font-weight="bold">stream</text>
+<text x="20" y="866.5">decode_all/128KiB</text>
+<text x="406" y="866.5" text-anchor="end" fill="#52514e">373 µs</text>
+<rect x="647.3" y="858" width="2.1" height="9" fill="#e4e3df"/>
+<rect x="648.4" y="859" width="10.9" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: +1.2% (+0.9% to +1.4%)</title></rect>
+<path d="M657.2 862.5H661.3M657.2 859.5v6M661.3 859.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="881.5">decode_all/4KiB</text>
+<text x="406" y="881.5" text-anchor="end" fill="#52514e">18.2 µs</text>
+<rect x="648.0" y="873" width="1.0" height="9" fill="#e4e3df"/>
+<rect x="648.4" y="874" width="1.0" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: +0.0% (-0.3% to +0.4%)</title></rect>
+<path d="M645.1 877.5H652.0M645.1 874.5v6M652.0 874.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="896.5">decode_all/4MiB</text>
+<text x="406" y="896.5" text-anchor="end" fill="#52514e">16.1 ms</text>
+<rect x="646.9" y="888" width="3.2" height="9" fill="#e4e3df"/>
+<rect x="425.6" y="889" width="222.8" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: -23.6% (-23.6% to -23.5%)</title></rect>
+<path d="M425.1 892.5H426.3M425.1 889.5v6M426.3 889.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="911.5">decode_all/64B</text>
+<text x="406" y="911.5" text-anchor="end" fill="#52514e">860 ns</text>
+<rect x="646.1" y="903" width="4.4" height="9" fill="#e4e3df"/>
+<rect x="612.3" y="904" width="36.1" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: -3.8% (-4.0% to -3.5%)</title></rect>
+<path d="M610.5 907.5H614.8M610.5 904.5v6M614.8 904.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="926.5">encode_all/128KiB</text>
+<text x="406" y="926.5" text-anchor="end" fill="#52514e">978 µs</text>
+<rect x="645.9" y="918" width="4.8" height="9" fill="#e4e3df"/>
+<rect x="648.4" y="919" width="3.9" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: +0.4% (-0.6% to +1.4%)</title></rect>
+<path d="M642.9 922.5H661.4M642.9 919.5v6M661.4 919.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="941.5">encode_all/4KiB</text>
+<text x="406" y="941.5" text-anchor="end" fill="#52514e">44.2 µs</text>
+<rect x="640.2" y="933" width="16.6" height="9" fill="#e4e3df"/>
+<rect x="648.4" y="934" width="15.5" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: +1.6% (+1.2% to +2.1%)</title></rect>
+<path d="M660.2 937.5H667.8M660.2 934.5v6M667.8 934.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="956.5">encode_all/4MiB</text>
+<text x="406" y="956.5" text-anchor="end" fill="#52514e">30.2 ms</text>
+<rect x="644.3" y="948" width="8.8" height="9" fill="#e4e3df"/>
+<rect x="643.7" y="949" width="4.7" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: -0.5% (-1.5% to +0.6%)</title></rect>
+<path d="M634.1 952.5H653.6M634.1 949.5v6M653.6 949.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="971.5">encode_all/64B</text>
+<text x="406" y="971.5" text-anchor="end" fill="#52514e">4.26 µs</text>
+<rect x="618.6" y="963" width="60.3" height="9" fill="#e4e3df"/>
+<rect x="628.4" y="964" width="20.0" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: -2.1% (-3.5% to -0.8%)</title></rect>
+<path d="M615.3 967.5H641.2M615.3 964.5v6M641.2 964.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="986.5">read_decoder_256B_reads/128KiB</text>
+<text x="406" y="986.5" text-anchor="end" fill="#52514e">381 µs</text>
+<rect x="641.8" y="978" width="13.2" height="9" fill="#e4e3df"/>
+<rect x="640.0" y="979" width="8.4" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: -0.9% (-1.0% to -0.7%)</title></rect>
+<path d="M638.7 982.5H641.3M638.7 979.5v6M641.3 979.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="1001.5">read_decoder_256B_reads/4KiB</text>
+<text x="406" y="1001.5" text-anchor="end" fill="#52514e">18.9 µs</text>
+<rect x="645.5" y="993" width="5.6" height="9" fill="#e4e3df"/>
+<rect x="646.5" y="994" width="1.8" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: -0.2% (-0.3% to -0.1%)</title></rect>
+<path d="M645.1 997.5H647.8M645.1 994.5v6M647.8 994.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="1016.5">read_decoder_256B_reads/4MiB</text>
+<text x="406" y="1016.5" text-anchor="end" fill="#52514e">12 ms</text>
+<rect x="644.6" y="1008" width="7.6" height="9" fill="#e4e3df"/>
+<rect x="648.4" y="1009" width="1.7" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: +0.2% (+0.2% to +0.2%)</title></rect>
+<path d="M649.8 1012.5H650.6M649.8 1009.5v6M650.6 1009.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="1031.5">read_decoder_256B_reads/64B</text>
+<text x="406" y="1031.5" text-anchor="end" fill="#52514e">743 ns</text>
+<rect x="645.8" y="1023" width="5.1" height="9" fill="#e4e3df"/>
+<rect x="648.4" y="1024" width="19.8" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: +2.1% (+2.0% to +2.2%)</title></rect>
+<path d="M667.2 1027.5H669.3M667.2 1024.5v6M669.3 1024.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="1046.5">write_decoder_512B_writes/128KiB</text>
+<text x="406" y="1046.5" text-anchor="end" fill="#52514e">373 µs</text>
+<rect x="646.3" y="1038" width="4.1" height="9" fill="#e4e3df"/>
+<rect x="642.1" y="1039" width="6.3" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: -0.7% (-1.3% to -0.0%)</title></rect>
+<path d="M636.2 1042.5H648.1M636.2 1039.5v6M648.1 1039.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="1061.5">write_decoder_512B_writes/4KiB</text>
+<text x="406" y="1061.5" text-anchor="end" fill="#52514e">18.6 µs</text>
+<rect x="641.1" y="1053" width="14.6" height="9" fill="#e4e3df"/>
+<rect x="641.8" y="1054" width="6.6" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: -0.7% (-0.8% to -0.6%)</title></rect>
+<path d="M640.7 1057.5H642.8M640.7 1054.5v6M642.8 1054.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="1076.5">write_decoder_512B_writes/4MiB</text>
+<text x="406" y="1076.5" text-anchor="end" fill="#52514e">12.2 ms</text>
+<rect x="643.5" y="1068" width="9.4" height="9" fill="#e4e3df"/>
+<rect x="638.4" y="1069" width="10.0" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: -1.1% (-1.1% to -1.0%)</title></rect>
+<path d="M638.0 1072.5H638.7M638.0 1069.5v6M638.7 1069.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="1091.5">write_decoder_512B_writes/64B</text>
+<text x="406" y="1091.5" text-anchor="end" fill="#52514e">799 ns</text>
+<rect x="567.0" y="1083" width="162.5" height="9" fill="#e4e3df"/>
+<rect x="612.9" y="1084" width="35.5" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: -3.8% (-3.8% to -3.6%)</title></rect>
+<path d="M612.2 1087.5H614.1M612.2 1084.5v6M614.1 1084.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="1106.5">write_encoder_512B_writes/128KiB</text>
+<text x="406" y="1106.5" text-anchor="end" fill="#52514e">948 µs</text>
+<rect x="647.9" y="1098" width="1.1" height="9" fill="#e4e3df"/>
+<rect x="648.4" y="1099" width="10.2" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: +1.1% (+1.0% to +1.2%)</title></rect>
+<path d="M657.5 1102.5H659.7M657.5 1099.5v6M659.7 1099.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="1121.5">write_encoder_512B_writes/4KiB</text>
+<text x="406" y="1121.5" text-anchor="end" fill="#52514e">106 µs</text>
+<rect x="646.8" y="1113" width="2.9" height="9" fill="#e4e3df"/>
+<rect x="648.4" y="1114" width="7.7" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: +0.8% (+0.2% to +1.4%)</title></rect>
+<path d="M650.6 1117.5H661.6M650.6 1114.5v6M661.6 1114.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="1136.5">write_encoder_512B_writes/4MiB</text>
+<text x="406" y="1136.5" text-anchor="end" fill="#52514e">30.2 ms</text>
+<rect x="641.9" y="1128" width="13.4" height="9" fill="#e4e3df"/>
+<rect x="648.4" y="1129" width="12.5" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: +1.3% (+0.6% to +2.0%)</title></rect>
+<path d="M654.4 1132.5H667.7M654.4 1129.5v6M667.7 1129.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="1151.5">write_encoder_512B_writes/64B</text>
+<text x="406" y="1151.5" text-anchor="end" fill="#52514e">68.3 µs</text>
+<rect x="646.0" y="1143" width="4.8" height="9" fill="#e4e3df"/>
+<rect x="648.4" y="1144" width="3.9" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: +0.4% (-0.3% to +1.1%)</title></rect>
+<path d="M645.8 1147.5H658.9M645.8 1144.5v6M658.9 1144.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="12" y="1175" font-weight="bold">with_context</text>
+<text x="20" y="1190.5">decode_100x256B</text>
+<text x="406" y="1190.5" text-anchor="end" fill="#52514e">329 µs</text>
+<rect x="645.9" y="1182" width="4.3" height="9" fill="#e4e3df"/>
+<rect x="648.4" y="1183" width="4.5" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: +0.5% (+0.0% to +0.9%)</title></rect>
+<path d="M648.7 1186.5H656.8M648.7 1183.5v6M656.8 1183.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="1205.5">encode_100x256B</text>
+<text x="406" y="1205.5" text-anchor="end" fill="#52514e">921 µs</text>
+<rect x="640.9" y="1197" width="14.8" height="9" fill="#e4e3df"/>
+<rect x="648.4" y="1198" width="50.0" height="7" rx="2" fill="#2a78d6"><title>dict-workers-401: +5.3% (+5.0% to +5.6%)</title></rect>
+<path d="M695.2 1201.5H701.7M695.2 1198.5v6M701.7 1198.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="412.0" y="1224" text-anchor="middle">-25%</text>
+<text x="459.3" y="1224" text-anchor="middle">-20%</text>
+<text x="506.5" y="1224" text-anchor="middle">-15%</text>
+<text x="553.8" y="1224" text-anchor="middle">-10%</text>
+<text x="601.1" y="1224" text-anchor="middle">-5%</text>
+<text x="648.4" y="1224" text-anchor="middle">+0%</text>
+<text x="695.6" y="1224" text-anchor="middle">+5%</text>
+<text x="742.9" y="1224" text-anchor="middle">+10%</text>
+<text x="790.2" y="1224" text-anchor="middle">+15%</text>
+<text x="837.5" y="1224" text-anchor="middle">+20%</text>
+<text x="884.7" y="1224" text-anchor="middle">+25%</text>
+<text x="932.0" y="1224" text-anchor="middle">+30%</text>
+</svg>
