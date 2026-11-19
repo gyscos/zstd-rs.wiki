@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="964" height="424" viewBox="0 0 964 424" font-family="sans-serif" font-size="11" fill="#0b0b0b">
+<rect width="964" height="424" fill="#fcfcfb"/>
+<line x1="412.0" y1="130" x2="412.0" y2="394" stroke="#ebeae6" stroke-width="1"/>
+<line x1="455.3" y1="130" x2="455.3" y2="394" stroke="#ebeae6" stroke-width="1"/>
+<line x1="498.7" y1="130" x2="498.7" y2="394" stroke="#ebeae6" stroke-width="1"/>
+<line x1="542.0" y1="130" x2="542.0" y2="394" stroke="#ebeae6" stroke-width="1"/>
+<line x1="585.3" y1="130" x2="585.3" y2="394" stroke="#ebeae6" stroke-width="1"/>
+<line x1="628.7" y1="130" x2="628.7" y2="394" stroke="#ebeae6" stroke-width="1"/>
+<line x1="672.0" y1="130" x2="672.0" y2="394" stroke="#52514e" stroke-width="1"/>
+<line x1="715.3" y1="130" x2="715.3" y2="394" stroke="#ebeae6" stroke-width="1"/>
+<line x1="758.7" y1="130" x2="758.7" y2="394" stroke="#ebeae6" stroke-width="1"/>
+<line x1="802.0" y1="130" x2="802.0" y2="394" stroke="#ebeae6" stroke-width="1"/>
+<line x1="845.3" y1="130" x2="845.3" y2="394" stroke="#ebeae6" stroke-width="1"/>
+<line x1="888.7" y1="130" x2="888.7" y2="394" stroke="#ebeae6" stroke-width="1"/>
+<line x1="932.0" y1="130" x2="932.0" y2="394" stroke="#ebeae6" stroke-width="1"/>
+<text x="12" y="23" font-weight="bold">Time compared to main (lower is faster)</text>
+<rect x="12" y="34" width="14" height="10" rx="2" fill="#2a78d6"/>
+<text x="32" y="43">5c870c0</text>
+<rect x="12" y="56" width="14" height="10" rx="2" fill="#eb6834"/>
+<text x="32" y="65">ff0fa76</text>
+<rect x="12" y="78" width="14" height="10" fill="#e4e3df"/>
+<text x="32" y="87">main's own spread; error bars: lowest to highest bound of both rounds' 95% intervals</text>
+<text x="412.0" y="116" text-anchor="middle">-6%</text>
+<text x="455.3" y="116" text-anchor="middle">-5%</text>
+<text x="498.7" y="116" text-anchor="middle">-4%</text>
+<text x="542.0" y="116" text-anchor="middle">-3%</text>
+<text x="585.3" y="116" text-anchor="middle">-2%</text>
+<text x="628.7" y="116" text-anchor="middle">-1%</text>
+<text x="672.0" y="116" text-anchor="middle">+0%</text>
+<text x="715.3" y="116" text-anchor="middle">+1%</text>
+<text x="758.7" y="116" text-anchor="middle">+2%</text>
+<text x="802.0" y="116" text-anchor="middle">+3%</text>
+<text x="845.3" y="116" text-anchor="middle">+4%</text>
+<text x="888.7" y="116" text-anchor="middle">+5%</text>
+<text x="932.0" y="116" text-anchor="middle">+6%</text>
+<text x="406" y="126" text-anchor="end" fill="#52514e">main</text>
+<text x="12" y="147" font-weight="bold">frames</text>
+<text x="20" y="167.0">2_workers_100x256B</text>
+<text x="406" y="167.0" text-anchor="end" fill="#52514e">809 µs</text>
+<rect x="665.9" y="154" width="12.9" height="18" fill="#e4e3df"/>
+<rect x="672.0" y="155" width="50.8" height="7" rx="2" fill="#2a78d6"><title>5c870c0: +1.2% (+1.0% to +1.4%)</title></rect>
+<path d="M715.8 158.5H730.5M715.8 155.5v6M730.5 155.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="672.0" y="164" width="41.8" height="7" rx="2" fill="#eb6834"><title>ff0fa76: +1.0% (+0.4% to +1.5%)</title></rect>
+<path d="M690.1 167.5H737.8M690.1 164.5v6M737.8 164.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="191.0">2_workers_alternating_prefix_100x256B</text>
+<text x="406" y="191.0" text-anchor="end" fill="#52514e">600 µs</text>
+<rect x="654.2" y="178" width="35.3" height="18" fill="#e4e3df"/>
+<rect x="667.4" y="179" width="4.6" height="7" rx="2" fill="#2a78d6"><title>5c870c0: -0.1% (-0.3% to +0.1%)</title></rect>
+<path d="M657.1 182.5H676.6M657.1 179.5v6M676.6 179.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="672.0" y="188" width="44.2" height="7" rx="2" fill="#eb6834"><title>ff0fa76: +1.0% (+0.3% to +1.8%)</title></rect>
+<path d="M684.0 191.5H748.8M684.0 188.5v6M748.8 188.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="215.0">2_workers_prefix_100x256B</text>
+<text x="406" y="215.0" text-anchor="end" fill="#52514e">353 µs</text>
+<rect x="662.1" y="202" width="20.2" height="18" fill="#e4e3df"/>
+<rect x="672.0" y="203" width="1.3" height="7" rx="2" fill="#2a78d6"><title>5c870c0: +0.0% (-0.6% to +0.7%)</title></rect>
+<path d="M646.4 206.5H700.7M646.4 203.5v6M700.7 203.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="661.5" y="212" width="10.5" height="7" rx="2" fill="#eb6834"><title>ff0fa76: -0.2% (-0.4% to -0.1%)</title></rect>
+<path d="M656.3 215.5H666.5M656.3 212.5v6M666.5 212.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="239.0">no_workers_100x256B</text>
+<text x="406" y="239.0" text-anchor="end" fill="#52514e">810 µs</text>
+<rect x="668.0" y="226" width="8.4" height="18" fill="#e4e3df"/>
+<rect x="669.0" y="227" width="3.0" height="7" rx="2" fill="#2a78d6"><title>5c870c0: -0.1% (-0.3% to +0.3%)</title></rect>
+<path d="M656.9 230.5H685.9M656.9 227.5v6M685.9 227.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="672.0" y="236" width="10.6" height="7" rx="2" fill="#eb6834"><title>ff0fa76: +0.2% (-0.2% to +0.7%)</title></rect>
+<path d="M662.9 239.5H701.3M662.9 236.5v6M701.3 236.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="12" y="267" font-weight="bold">safe_stream</text>
+<text x="20" y="287.0">compress_stream2_64B_chunks</text>
+<text x="406" y="287.0" text-anchor="end" fill="#52514e">978 µs</text>
+<rect x="645.6" y="274" width="55.3" height="18" fill="#e4e3df"/>
+<rect x="627.4" y="275" width="44.6" height="7" rx="2" fill="#2a78d6"><title>5c870c0: -1.0% (-1.4% to -0.6%)</title></rect>
+<path d="M609.8 278.5H645.8M609.8 275.5v6M645.8 275.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="616.2" y="284" width="55.8" height="7" rx="2" fill="#eb6834"><title>ff0fa76: -1.3% (-1.9% to -0.6%)</title></rect>
+<path d="M588.7 287.5H644.3M588.7 284.5v6M644.3 284.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="311.0">decompress_stream_64B_chunks</text>
+<text x="406" y="311.0" text-anchor="end" fill="#52514e">376 µs</text>
+<rect x="667.6" y="298" width="8.8" height="18" fill="#e4e3df"/>
+<rect x="645.8" y="299" width="26.2" height="7" rx="2" fill="#2a78d6"><title>5c870c0: -0.6% (-0.6% to -0.6%)</title></rect>
+<path d="M644.8 302.5H647.3M644.8 299.5v6M647.3 299.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="672.0" y="308" width="12.2" height="7" rx="2" fill="#eb6834"><title>ff0fa76: +0.3% (+0.2% to +0.4%)</title></rect>
+<path d="M680.9 311.5H688.0M680.9 308.5v6M688.0 308.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="12" y="339" font-weight="bold">with_context</text>
+<text x="20" y="359.0">decode_100x256B</text>
+<text x="406" y="359.0" text-anchor="end" fill="#52514e">329 µs</text>
+<rect x="657.7" y="346" width="27.0" height="18" fill="#e4e3df"/>
+<rect x="672.0" y="347" width="7.8" height="7" rx="2" fill="#2a78d6"><title>5c870c0: +0.2% (+0.0% to +0.3%)</title></rect>
+<path d="M672.4 350.5H685.0M672.4 347.5v6M685.0 347.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="672.0" y="356" width="6.7" height="7" rx="2" fill="#eb6834"><title>ff0fa76: +0.2% (-0.0% to +0.3%)</title></rect>
+<path d="M672.0 359.5H685.9M672.0 356.5v6M685.9 356.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="20" y="383.0">encode_100x256B</text>
+<text x="406" y="383.0" text-anchor="end" fill="#52514e">932 µs</text>
+<rect x="664.6" y="370" width="16.6" height="18" fill="#e4e3df"/>
+<rect x="660.6" y="371" width="11.4" height="7" rx="2" fill="#2a78d6"><title>5c870c0: -0.3% (-0.8% to +0.3%)</title></rect>
+<path d="M636.4 374.5H686.8M636.4 371.5v6M686.8 371.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<rect x="612.1" y="380" width="59.9" height="7" rx="2" fill="#eb6834"><title>ff0fa76: -1.4% (-1.8% to -1.0%)</title></rect>
+<path d="M594.5 383.5H628.9M594.5 380.5v6M628.9 380.5v6" stroke="#0b0b0b" stroke-width="1" fill="none"/>
+<text x="412.0" y="406" text-anchor="middle">-6%</text>
+<text x="455.3" y="406" text-anchor="middle">-5%</text>
+<text x="498.7" y="406" text-anchor="middle">-4%</text>
+<text x="542.0" y="406" text-anchor="middle">-3%</text>
+<text x="585.3" y="406" text-anchor="middle">-2%</text>
+<text x="628.7" y="406" text-anchor="middle">-1%</text>
+<text x="672.0" y="406" text-anchor="middle">+0%</text>
+<text x="715.3" y="406" text-anchor="middle">+1%</text>
+<text x="758.7" y="406" text-anchor="middle">+2%</text>
+<text x="802.0" y="406" text-anchor="middle">+3%</text>
+<text x="845.3" y="406" text-anchor="middle">+4%</text>
+<text x="888.7" y="406" text-anchor="middle">+5%</text>
+<text x="932.0" y="406" text-anchor="middle">+6%</text>
+</svg>
